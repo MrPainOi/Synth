@@ -1,0 +1,13 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/Synth-Android.apk",
+  "sha256": "fdfd431f86cc3b591753b6a4a7934286845b5a7d9694674434f361071137d102",
+  "size": 7985327,
+  "mandatory": false,
+  "changelog": [
+    "Perbaikan audio offline",
+    "Perbaikan animasi & performa lirik",
+    "In-app updater otomatis"
+  ]
+}
