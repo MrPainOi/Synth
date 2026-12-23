@@ -1,13 +1,14 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "apkUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/Synth-Android.apk",
-  "sha256": "fdfd431f86cc3b591753b6a4a7934286845b5a7d9694674434f361071137d102",
-  "size": 7985327,
+  "sha256": "e1e7b6889403a12cbf29e8d88f1543283170318c099bfbff14b3f8a2da96177c",
+  "size": 7809395,
   "mandatory": false,
   "changelog": [
-    "Perbaikan audio offline",
-    "Perbaikan animasi & performa lirik",
-    "In-app updater otomatis"
+    "Hapus visualizer di media player",
+    "Hapus settings/EQ di media player",
+    "Perbaikan lag & flicker lirik di Word/Line mode",
+    "Perbaikan gradient bar atas & bawah pada lirik"
   ]
 }
