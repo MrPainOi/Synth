@@ -1,14 +1,15 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/Synth-Android.apk",
-  "sha256": "46a3b6faeed19619f4e3f2857fdc6b44cb6e848ac571a83ea7432b805613989d",
-  "size": 7810728,
+  "sha256": "42823c0adcd1846c9c1c28a44886788cb7a24ead4342a5dec92af3774c14bd3e",
+  "size": 7855873,
   "mandatory": false,
   "changelog": [
-    "Perbaikan layout bawah media player",
-    "Perbaikan lirik kedap-kedip (120 FPS halus)",
-    "Tombol EQ di media player dikembalikan",
-    "Hapus visualizer & settings lirik di media player"
+    "Fitur WiFi Connect HP <-> PC & HP <-> HP (player utama jadi remote)",
+    "Lirik tersinkron saat mengontrol PC dari HP",
+    "Slider volume device di dalam menu Connect",
+    "Perbaikan impor playlist Spotify (hingga 5.000 lagu) & YouTube Mix",
+    "Perbaikan bug judul tidak sesuai audio & duplikat di Downloaded"
   ]
 }
