@@ -1,11 +1,20 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.2",
+  "versionCode": 7,
+  "versionName": "1.3.3",
   "apkUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/Synth-Android.apk",
-  "sha256": "06436e4c8c6e357cdb0b6d03bd797bb9aac30f02c7706a7557cc6460c1b33100",
-  "size": 7857186,
+  "sha256": "b6f8004ad23779faef64f5425a0c2d9df37c5c2eb22dd6f632c3d6cf72f44089",
+  "size": 7729798,
+  "bundleUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/synth-web.zip",
+  "bundleSha256": "ad315fa0b8b58836b9d996c97f085419068cc3332f88d67b3e030b89eafba476",
+  "bundleSize": 3569628,
+  "webVersion": 7,
+  "webVersionName": "1.3.3",
+  "minNativeVersionCode": 7,
   "mandatory": false,
   "changelog": [
-    "Synth v1.3.2"
+    "update Synth v1.3.3",
+    "lirik cantik",
+    "bg cantik",
+    "fix lag"
   ]
 }
