@@ -1,23 +1,19 @@
 {
   "versionCode": 11,
-  "versionName": "1.3.6",
+  "versionName": "1.3.7",
   "apkUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/Synth-Android.apk",
-  "sha256": "868561ed69f7459ab7b49f6b0638dafe50dc45d77dd4c2759be3402cea95e09b",
-  "size": 7908219,
+  "sha256": "4edebc258f29d2fda674ffb3350ee5078301d272b188a9c91e188262c8187ee0",
+  "size": 7978956,
   "bundleUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/synth-web.zip",
-  "bundleSha256": "465e0ca846bde7f3d147b8b5de69dbf1b39c4c9d3b57a1d91f0231f52f08cbc2",
-  "bundleSize": 3575439,
-  "webVersion": 11,
-  "webVersionName": "1.3.6",
+  "bundleSha256": "93bb4190d8cd65014a3c38e762c5d118b786e4b3d5e31462b5f621b61195bc4f",
+  "bundleSize": 3575900,
+  "webVersion": 13,
+  "webVersionName": "1.3.7",
   "minNativeVersionCode": 11,
   "mandatory": false,
   "changelog": [
-    "Notifikasi media ala Spotify (album art, Play/Pause, Next/Previous, seek bar interaktif & tombol headset)",
-    "Musik tetap stabil di background dengan Foreground Service, WakeLock, dan WifiLock",
-    "Pemberitahuan non-intrusive pengaturan baterai background untuk perangkat Xiaomi/POCO/Oppo/Realme/Vivo/Samsung",
-    "Hapus playlist kini tetap berada di halaman Library (bukan kembali ke Home)",
-    "Perbaikan layout pencarian di dalam playlist agar tidak memotong toolbar ke kiri",
-    "Menghapus tombol + (Add local files) yang tidak berfungsi di Android",
-    "Perbaikan updater OTA agar install APK baru otomatis mengganti bundle OTA lama"
+    "Lirik aktif 1 baris tampil langsung di bawah judul lagu pada notifikasi media (1 notifikasi rapi)",
+    "Nama artis dipindah ke header notifikasi saat lirik aktif dan otomatis kembali saat pause atau tanpa lirik",
+    "Sinkronisasi lirik notifikasi berbasis timestamp (tetap jalan meski layar mati / di background)"
   ]
 }
