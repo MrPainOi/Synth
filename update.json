@@ -1,19 +1,21 @@
 {
   "versionCode": 11,
-  "versionName": "1.3.7",
+  "versionName": "1.3.8",
   "apkUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/Synth-Android.apk",
-  "sha256": "4edebc258f29d2fda674ffb3350ee5078301d272b188a9c91e188262c8187ee0",
-  "size": 7978956,
+  "sha256": "a4ad8c351a72587e0498c29bcf672cc473e29fb06cb1a299e3034b2d6f679073",
+  "size": 8104461,
   "bundleUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/synth-web.zip",
-  "bundleSha256": "93bb4190d8cd65014a3c38e762c5d118b786e4b3d5e31462b5f621b61195bc4f",
-  "bundleSize": 3575900,
-  "webVersion": 13,
-  "webVersionName": "1.3.7",
+  "bundleSha256": "1d452ec9c3347247b22f54406cfa4eaaae5745c8d1214aa533e3d44240e19265",
+  "bundleSize": 3610358,
+  "webVersion": 14,
+  "webVersionName": "1.3.8",
   "minNativeVersionCode": 11,
   "mandatory": false,
   "changelog": [
-    "Lirik aktif 1 baris tampil langsung di bawah judul lagu pada notifikasi media (1 notifikasi rapi)",
-    "Nama artis dipindah ke header notifikasi saat lirik aktif dan otomatis kembali saat pause atau tanpa lirik",
-    "Sinkronisasi lirik notifikasi berbasis timestamp (tetap jalan meski layar mati / di background)"
+    "Synth Session / Wrap baru (22 slide editorial print, 100% data asli, kuis Era & Lagu #1 terkunci, tombol Next tunggal, pratinjau langsung ke best part)",
+    "Perbaikan bug durasi Wrap yang sempat tampil 1 min menjadi total menit asli yang akurat",
+    "Welcome Setup sekali tampil (pilih Bahasa Indonesia/English, nama tampilan, genre favorit)",
+    "Sinkronisasi profil & statistik dengar consenting ke database Synth (Cloudflare D1 + Google Sheet)",
+    "Perbaikan penuh diskografi artis di halaman profil & preset EQ dropdown dalam jendela"
   ]
 }
