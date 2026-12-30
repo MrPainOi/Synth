@@ -2,19 +2,19 @@
   "versionCode": 15,
   "versionName": "1.3.9",
   "apkUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/Synth-Android.apk",
-  "sha256": "83f6d0a836354f9ca02a3015f5d8dca93b73f3049aa10de91010f6c36e047dbe",
-  "size": 8038176,
+  "sha256": "36e7d994f3673f38ff752952fd5d050910f4b6be680027e737087f35ff9fd43f",
+  "size": 8100677,
   "bundleUrl": "https://github.com/MrPainOi/Synth/releases/latest/download/synth-web.zip",
-  "bundleSha256": "b54fa4cc09154485b7c95b7b8c8eb83e4e5014780182b526cf18f74accf3e6f0",
-  "bundleSize": 3621957,
-  "webVersion": 17,
-  "webVersionName": "1.3.11",
+  "bundleSha256": "e3c5286075298556ce532abdb054d14bc6c9957d52cd2c17a1089ed40abb535b",
+  "bundleSize": 3590882,
+  "webVersion": 18,
+  "webVersionName": "1.3.12",
   "minNativeVersionCode": 15,
   "mandatory": false,
   "changelog": [
-    "Perbaikan error \"Unable To Load Song\" (MEDIA_ELEMENT_ERROR: Format error) di beberapa perangkat Android seperti Redmi Note 10 Pro",
-    "Memprioritaskan codec AAC-LC (itag 140 / mp4a.40.2) yang jauh lebih kompatibel dibanding HE-AAC (itag 139 / mp4a.40.5) termasuk pada mode hemat data",
-    "Rotasi otomatis format & client YouTube saat pemutaran gagal (AAC-LC → Opus/WebM → client cadangan), serta hapus cache stream yang bermasalah",
-    "Menambahkan probe diagnostik [proxy-probe] pada Log Aplikasi untuk mencatat status HTTP StreamProxy dan dukungan codec jika error masih terjadi"
+    "Daftar aplikasi di Settings → Integrations kini tampil 2 kolom berselang-seling (lebih ringkas & rapi di portrait, landscape, maupun PC)",
+    "Perapian tinggi kartu Lirik di layar kunci di Android agar seluruh aplikasi import muat dalam 1 layar",
+    "Migrasi aman data v2 (__synth_keys_migrated_v2): menggabungkan statistik Wrap, recap log, dan indeks lagu offline dari kunci lama riff_* tanpa kehilangan data",
+    "Rename penuh string & metadata internal ke Synth / Ukir Studio, hapus 8 tab Settings yang tidak dipakai beserta kode mati & JS nyasar di CSS"
   ]
 }
